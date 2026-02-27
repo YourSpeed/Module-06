@@ -1,0 +1,172 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  transition: border-color 0.25s, box-shadow 0.25s;
+  animation: slideIn 0.4s ease both;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card:hover {
+  border-color: var(--card-color);
+  box-shadow: 0 0 24px -4px color-mix(in srgb, var(--card-color) 20%, transparent);
+}
+
+.card.open {
+  border-color: var(--card-color);
+  box-shadow: 0 0 32px -4px color-mix(in srgb, var(--card-color) 25%, transparent);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 20px 24px;
+  cursor: pointer;
+  text-align: left;
+  gap: 16px;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.index {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--card-color);
+  letter-spacing: 2px;
+  opacity: 0.6;
+  flex-shrink: 0;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--card-color);
+  letter-spacing: 1px;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.tagline {
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  font-weight: 400;
+}
+
+.chevron {
+  font-size: 22px;
+  color: var(--card-color);
+  font-weight: 300;
+  flex-shrink: 0;
+  line-height: 1;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.header:hover .chevron {
+  opacity: 1;
+}
+
+/* ── Body ── */
+.body {
+  padding: 0 24px 28px;
+  animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.desc {
+  font-size: 0.88rem;
+  line-height: 1.85;
+  color: var(--text-dim);
+  margin-bottom: 20px;
+  border-left: 2px solid var(--card-color);
+  padding-left: 14px;
+}
+
+.points {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 600px) {
+  .points { grid-template-columns: 1fr; }
+}
+
+.point {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  line-height: 1.5;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--card-color);
+  flex-shrink: 0;
+  margin-top: 6px;
+}
+
+/* ── Code area ── */
+.codeWrap {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.codeHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg);
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.codeLang {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--card-color);
+  background: color-mix(in srgb, var(--card-color) 12%, transparent);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.codeTitle {
+  font-size: 11px;
+  color: var(--text-muted);
+}

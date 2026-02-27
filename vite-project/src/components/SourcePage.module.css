@@ -1,0 +1,132 @@
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--badge-color);
+  border: 1px solid var(--badge-color);
+  padding: 3px 10px;
+  border-radius: 4px;
+  margin-bottom: 14px;
+  opacity: 0.8;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-weight: 800;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+
+.fileBox {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #060810;
+}
+
+.fileHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 16px;
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dots span {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--border-hover);
+}
+
+.dots span:nth-child(1) { background: #ff5f57; }
+.dots span:nth-child(2) { background: #febc2e; }
+.dots span:nth-child(3) { background: #28c840; }
+
+.fileName {
+  font-size: 11px;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.copyBtn {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.copyBtn:hover {
+  color: var(--text);
+  border-color: var(--accent-blue);
+}
+
+.codeArea {
+  max-height: calc(100vh - 240px);
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+.pre {
+  padding: 16px 0;
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.7;
+  min-width: max-content;
+}
+
+.line {
+  display: flex;
+  padding: 0 20px;
+}
+
+.line:hover {
+  background: rgba(255,255,255,0.02);
+}
+
+.ln {
+  color: #2a3550;
+  user-select: none;
+  min-width: 40px;
+  text-align: right;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.code {
+  color: #7c8fab;
+  white-space: pre;
+}
